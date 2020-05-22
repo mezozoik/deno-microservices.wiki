@@ -1,6 +1,6 @@
 # News
-- URL located config store
-- MySQL database store
+- config store: URL located config store
+- config store: MySQL database store
 
 
  
